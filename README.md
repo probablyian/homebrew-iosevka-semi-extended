@@ -1,6 +1,6 @@
 # Iosevka SemiExtended
 
-![Iosevka SemiExtended and Iosevka SemiExtended SS14 side by side, with all nine weights](images/hero.png)
+![Iosevka SemiExtended, Iosevka SemiExtended SS14 and Iosevka SemiExtended SS15 side by side, with all nine weights](images/hero.png)
 
 [Iosevka](https://github.com/be5invis/Iosevka), unmodified, in the SemiExtended width (548). The release builds ship Normal and Extended only ([be5invis/Iosevka#3320](https://github.com/be5invis/Iosevka/issues/3320)), so this repo builds three release plans in the SemiExtended width and packages each as a Homebrew cask. Each gets its own family name, so `Iosevka`, `Iosevka SS14` and `Iosevka SS15` stay the standard width and font menus list the SemiExtended builds separately:
 
@@ -14,10 +14,10 @@ Each has all 9 weights in upright, italic and oblique.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/code-dark.png">
-  <img alt="The same TypeScript in Iosevka SemiExtended and Iosevka SemiExtended SS14, with ligatures" src="images/code-light.png">
+  <img alt="The same TypeScript in Iosevka SemiExtended, Iosevka SemiExtended SS14 and Iosevka SemiExtended SS15, with ligatures" src="images/code-light.png">
 </picture>
 
-![Character set in Iosevka SemiExtended and Iosevka SemiExtended SS14](images/glyphs.png)
+![Character set in Iosevka SemiExtended, Iosevka SemiExtended SS14 and Iosevka SemiExtended SS15](images/glyphs.png)
 
 ## Install
 
