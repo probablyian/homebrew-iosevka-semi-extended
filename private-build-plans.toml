@@ -3,7 +3,7 @@
 # stays the standard width. The width's menu value is 5 (Normal) so the family
 # name doesn't get "Semi-Extended" appended a second time. Weights and slopes are
 # left out, so all 9 weights and 3 slopes are built. The character variants and
-# stylistic sets stay in, so styles like SS14 and SS15 are a font feature away.
+# stylistic sets stay in, so editors can turn them on as font features.
 [buildPlans.IosevkaSemiExtended]
 family = "Iosevka SemiExtended"
 exportGlyphNames = true
