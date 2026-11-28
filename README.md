@@ -1,15 +1,15 @@
 # Iosevka SemiExtended
 
-![Iosevka SemiExtended, with all nine weights](images/hero.png)
+![Iosevka SemiExtended, with all nine weights](images/overview.png)
 
 [Iosevka](https://github.com/be5invis/Iosevka), unmodified, in the SemiExtended width (548). The release builds ship Normal and Extended only ([be5invis/Iosevka#3320](https://github.com/be5invis/Iosevka/issues/3320)), so this repo builds the release `Iosevka` plan in the SemiExtended width and packages it as the `font-iosevka-semi-extended` Homebrew cask. It has its own family name, `Iosevka SemiExtended`, so `Iosevka` stays the standard width and font menus list the SemiExtended build separately. It has all 9 weights in upright, italic and oblique, and keeps the character variants and [stylistic sets](#stylistic-sets).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/code-dark.png">
-  <img alt="TypeScript in Iosevka SemiExtended, with ligatures" src="images/code-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="images/typescript-dark.png">
+  <img alt="TypeScript in Iosevka SemiExtended, with ligatures" src="images/typescript-light.png">
 </picture>
 
-![Character set in Iosevka SemiExtended](images/glyphs.png)
+![Character set in Iosevka SemiExtended](images/character-set.png)
 
 ## Install
 
