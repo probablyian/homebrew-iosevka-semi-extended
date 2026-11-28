@@ -1,43 +1,14 @@
-# Each plan is a release plan from Iosevka's build-plans.toml with only one width:
-# glyphs 548 wide (SemiExtended), under its own family name so that "Iosevka",
-# "Iosevka SS14" and "Iosevka SS15" stay the standard width. The width's menu value
-# is 5 (Normal) so the family name doesn't get "Semi-Extended" appended a second time.
-# Weights and slopes are left out, so all 9 weights and 3 slopes are built.
-
-# The release "Iosevka" plan.
+# The release "Iosevka" plan from Iosevka's build-plans.toml with only one width:
+# glyphs 548 wide (SemiExtended), under its own family name so that "Iosevka"
+# stays the standard width. The width's menu value is 5 (Normal) so the family
+# name doesn't get "Semi-Extended" appended a second time. Weights and slopes are
+# left out, so all 9 weights and 3 slopes are built. The character variants and
+# stylistic sets stay in, so styles like SS14 and SS15 are a font feature away.
 [buildPlans.IosevkaSemiExtended]
 family = "Iosevka SemiExtended"
 exportGlyphNames = true
 
 [buildPlans.IosevkaSemiExtended.widths.Normal]
-shape = 548
-menu = 5
-css = "semi-expanded"
-
-# The release "IosevkaSS14" plan (JetBrains Mono style).
-[buildPlans.IosevkaSemiExtendedSS14]
-family = "Iosevka SemiExtended SS14"
-exportGlyphNames = true
-noCvSs = true
-
-[buildPlans.IosevkaSemiExtendedSS14.variants]
-inherits = "ss14"
-
-[buildPlans.IosevkaSemiExtendedSS14.widths.Normal]
-shape = 548
-menu = 5
-css = "semi-expanded"
-
-# The release "IosevkaSS15" plan (IBM Plex Mono style).
-[buildPlans.IosevkaSemiExtendedSS15]
-family = "Iosevka SemiExtended SS15"
-exportGlyphNames = true
-noCvSs = true
-
-[buildPlans.IosevkaSemiExtendedSS15.variants]
-inherits = "ss15"
-
-[buildPlans.IosevkaSemiExtendedSS15.widths.Normal]
 shape = 548
 menu = 5
 css = "semi-expanded"

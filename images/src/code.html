@@ -12,8 +12,8 @@ body { background: var(--bg); padding: 0 110px; display: flex; align-items: cent
 .title { flex: 1; text-align: center; font-size: 17px; color: var(--dim); margin-right: 60px; }
 .pane { position: relative; font-family: "Iosevka SemiExtended", monospace; }
 .pane + .pane { border-top: 1px solid var(--line); }
-.pane.ss14 { font-family: "Iosevka SemiExtended SS14", monospace; }
-.pane.ss15 { font-family: "Iosevka SemiExtended SS15", monospace; }
+.pane.ss14 pre { font-feature-settings: "calt" 1, "ss14" 1; }
+.pane.ss15 pre { font-feature-settings: "calt" 1, "ss15" 1; }
 .tag { position: absolute; top: 12px; right: 28px; font-size: 17px; color: var(--dim); }
 pre { font: inherit; font-size: 26px; line-height: 1.6; padding: 16px 0; color: var(--fg); }
 .l { display: block; padding: 0 36px 0 0; white-space: pre; }
@@ -26,8 +26,8 @@ pre { font: inherit; font-size: 26px; line-height: 1.6; padding: 16px 0; color: 
 <div class="win">
   <div class="bar"><div class="dots"><b></b><b></b><b></b></div><div class="title">cart.ts</div></div>
   <div class="pane" id="stock"><div class="tag">Iosevka SemiExtended</div><pre></pre></div>
-  <div class="pane ss14" id="ss14"><div class="tag">Iosevka SemiExtended SS14</div><pre></pre></div>
-  <div class="pane ss15" id="ss15"><div class="tag">Iosevka SemiExtended SS15</div><pre></pre></div>
+  <div class="pane ss14" id="ss14"><div class="tag">Iosevka SemiExtended · ss14</div><pre></pre></div>
+  <div class="pane ss15" id="ss15"><div class="tag">Iosevka SemiExtended · ss15</div><pre></pre></div>
 </div>
 <script>
 // {{class:text}} marks a highlighted span; text is HTML.
