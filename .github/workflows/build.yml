@@ -51,7 +51,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       matrix:
-        plan: [IosevkaSemiExtended, IosevkaSemiExtendedSS14]
+        plan: [IosevkaSemiExtended, IosevkaSemiExtendedSS14, IosevkaSemiExtendedSS15]
     steps:
       - uses: actions/checkout@v7
 
@@ -118,6 +118,7 @@ jobs:
           }
           bump font-iosevka-semi-extended "IosevkaSemiExtended-$VERSION.zip"
           bump font-iosevka-semi-extended-ss14 "IosevkaSemiExtendedSS14-$VERSION.zip"
+          bump font-iosevka-semi-extended-ss15 "IosevkaSemiExtendedSS15-$VERSION.zip"
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
