@@ -1,16 +1,19 @@
 <!doctype html><meta charset="utf-8"><link rel="stylesheet" href="common.css">
 <style>
-html { background-color: #1d2230; }
-body { background-color: #1d2230; color: #e5e9f0; padding: 72px 100px; }
+:root { --bg:#1d2230; --fg:#e5e9f0; --accent:#88c0d0; --t:#d8dee9; --small:#8795ad; }
+:root.light { --bg:#f4f6fa; --fg:#232936; --accent:#2a7389; --t:#2e3440; --small:#6b768c; }
+html { background-color: var(--bg); }
+body { background-color: var(--bg); color: var(--fg); padding: 72px 100px; }
 .head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 52px; }
 .head h2 { font-size: 40px; font-weight: 700; }
-.head span { font-size: 20px; color: #8795ad; }
+.head span { font-size: 20px; color: var(--small); }
 .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 52px 70px; }
-.lab { font-size: 16px; letter-spacing: .12em; text-transform: uppercase; color: #88c0d0; margin-bottom: 12px; }
-.t { font-size: 46px; line-height: 1.38; color: #d8dee9; word-break: break-all; }
+.lab { font-size: 16px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+.t { font-size: 46px; line-height: 1.38; color: var(--t); word-break: break-all; }
 .lig { grid-column: 1 / -1; }
 .lig .t { font-size: 44px; white-space: nowrap; }
 </style>
+<script>if (location.hash === '#light') document.documentElement.className = 'light';</script>
 <div class="head"><h2>Character set</h2><span>Iosevka SemiExtended · Regular</span></div>
 <div class="grid">
   <div><div class="lab">Uppercase</div><div class="t">ABCDEFGHIJKLMNOPQRSTUVWXYZ</div></div>

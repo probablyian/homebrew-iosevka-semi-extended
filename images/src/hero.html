@@ -1,17 +1,20 @@
 <!doctype html><meta charset="utf-8"><link rel="stylesheet" href="common.css">
 <style>
-html { background-color: #1d2230; }
-body { background-color: #1d2230; color: #e5e9f0; padding: 84px 100px; position: relative; }
-.eyebrow { font-size: 22px; letter-spacing: .14em; text-transform: uppercase; color: #88c0d0; }
+:root { --bg:#1d2230; --fg:#e5e9f0; --accent:#88c0d0; --sub:#9aa7bd; --abc:#d8dee9; --it:#a3be8c; --rule:#343c52; --w:#cfd6e6; --small:#8795ad; }
+:root.light { --bg:#f4f6fa; --fg:#232936; --accent:#2a7389; --sub:#5f6a83; --abc:#2e3440; --it:#4d7a30; --rule:#d5dbe6; --w:#3b4252; --small:#6b768c; }
+html { background-color: var(--bg); }
+body { background-color: var(--bg); color: var(--fg); padding: 84px 100px; position: relative; }
+.eyebrow { font-size: 22px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
 h1 { font-size: 132px; line-height: 1.02; font-weight: 700; margin-top: 18px; letter-spacing: -.01em; }
-h1 span { color: #88c0d0; }
-.sub { font-size: 30px; color: #9aa7bd; margin-top: 22px; }
-.abc { margin-top: 56px; font-size: 54px; line-height: 1.35; color: #d8dee9; }
-.abc i { color: #a3be8c; }
-.weights { position: absolute; left: 100px; right: 100px; bottom: 70px; display: flex; justify-content: space-between; border-top: 1px solid #343c52; padding-top: 28px; }
-.w { font-size: 30px; color: #cfd6e6; text-align: left; }
-.w small { display: block; font-size: 15px; font-weight: 400; color: #8795ad; margin-top: 8px; letter-spacing: .04em; }
+h1 span { color: var(--accent); }
+.sub { font-size: 30px; color: var(--sub); margin-top: 22px; }
+.abc { margin-top: 56px; font-size: 54px; line-height: 1.35; color: var(--abc); }
+.abc i { color: var(--it); }
+.weights { position: absolute; left: 100px; right: 100px; bottom: 70px; display: flex; justify-content: space-between; border-top: 1px solid var(--rule); padding-top: 28px; }
+.w { font-size: 30px; color: var(--w); text-align: left; }
+.w small { display: block; font-size: 15px; font-weight: 400; color: var(--small); margin-top: 8px; letter-spacing: .04em; }
 </style>
+<script>if (location.hash === '#light') document.documentElement.className = 'light';</script>
 <div class="eyebrow">Iosevka · 548 wide · Homebrew</div>
 <h1>Iosevka<br><span>SemiExtended</span></h1>
 <div class="sub">The width in between, as its own font family.</div>
