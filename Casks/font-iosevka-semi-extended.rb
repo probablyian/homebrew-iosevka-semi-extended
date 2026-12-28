@@ -1,6 +1,6 @@
 cask "font-iosevka-semi-extended" do
-  version "34.9.2"
-  sha256 "75508723f68776ca4f335d8ff7c22bcecfd643aa7e54abdef71b6815fb23ffec"
+  version "34.10.0"
+  sha256 "f152fb6a6ec6d4f9c0699b27e611dc006812b5017738e3ad28bc3ad2d86c76a2"
 
   url "https://github.com/probablyian/homebrew-iosevka-semi-extended/releases/download/v#{version}/IosevkaSemiExtended-#{version}.zip"
   name "Iosevka SemiExtended"
